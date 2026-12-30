@@ -9,10 +9,14 @@
 ## Application Snapshots
 
 ### Nocturnal Dark Mode (Unfolded Foldable / Tablet / Desktop Dual-Pane)
-![Mireya Dark Mode Snapshot](docs/screenshots/mireya-dark.jpg)
+<p align="center">
+  <img src="./docs/screenshots/mireya-dark.jpg" alt="Mireya Dark Mode Snapshot" width="100%" />
+</p>
 
 ### Porcelain Light Mode (Tactile 3D Ceramic Switches)
-![Mireya Light Mode Snapshot](docs/screenshots/mireya-light.jpg)
+<p align="center">
+  <img src="./docs/screenshots/mireya-light.jpg" alt="Mireya Light Mode Snapshot" width="100%" />
+</p>
 
 ---
 
