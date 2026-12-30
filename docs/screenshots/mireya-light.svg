@@ -1,0 +1,345 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Mireya Light Mode Porcelain 3D Ceramic Snapshot">
+  <defs>
+    <!-- Porcelain Light Ceramic Gradients -->
+    <linearGradient id="l-box" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="58%" stop-color="#F5F7FA"/>
+      <stop offset="100%" stop-color="#E6EBF2"/>
+    </linearGradient>
+    <radialGradient id="l-glow-bloom" cx="84%" cy="32%" r="58%">
+      <stop offset="0%" stop-color="#F5A642" stop-opacity="0.30"/>
+      <stop offset="60%" stop-color="#F5A642" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#F5A642" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="l-knob-lit" cx="38%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#FFF7DC"/>
+      <stop offset="100%" stop-color="#FFCA75"/>
+    </radialGradient>
+    <linearGradient id="l-knob" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E3E8F0"/>
+    </linearGradient>
+    <linearGradient id="l-btn-pri" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5A75D0"/>
+      <stop offset="100%" stop-color="#3A52A4"/>
+    </linearGradient>
+    <linearGradient id="l-bar-glow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F7BA5E"/>
+      <stop offset="100%" stop-color="#E28F2B"/>
+    </linearGradient>
+
+    <!-- Soft Sculptural Light Shadows -->
+    <filter id="l-shadow" x="-15%" y="-15%" width="130%" height="150%">
+      <feDropShadow dx="0" dy="3" stdDeviation="0" flood-color="#D1D8E3" flood-opacity="1"/>
+      <feDropShadow dx="0" dy="10" stdDeviation="8" flood-color="#1C2638" flood-opacity="0.14"/>
+    </filter>
+    <filter id="l-shadow-sm" x="-20%" y="-20%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="2.5" stdDeviation="0" flood-color="#D1D8E3" flood-opacity="1"/>
+      <feDropShadow dx="0" dy="6" stdDeviation="5" flood-color="#1C2638" flood-opacity="0.11"/>
+    </filter>
+    <filter id="l-amber-halo" x="-60%" y="-60%" width="220%" height="220%">
+      <feDropShadow dx="0" dy="2" stdDeviation="9" flood-color="#F5A642" flood-opacity="0.58"/>
+    </filter>
+    <filter id="l-pri-shadow" x="-15%" y="-20%" width="130%" height="160%">
+      <feDropShadow dx="0" dy="3" stdDeviation="0" flood-color="#293D82" flood-opacity="1"/>
+      <feDropShadow dx="0" dy="10" stdDeviation="8" flood-color="#4660B8" flood-opacity="0.32"/>
+    </filter>
+  </defs>
+
+  <!-- Main Canvas -->
+  <rect width="1280" height="720" rx="20" fill="#EAEEF3"/>
+
+  <!-- Left Navigation Rail -->
+  <rect x="0" y="0" width="212" height="720" rx="20" fill="#F7F9FC"/>
+  <rect x="192" y="0" width="20" height="720" fill="#F7F9FC"/>
+  <line x1="212" y1="0" x2="212" y2="720" stroke="#D7DFEA" stroke-width="1"/>
+
+  <!-- Brand Logo -->
+  <g transform="translate(24, 28)">
+    <circle cx="20" cy="20" r="20" fill="url(#l-knob-lit)" filter="url(#l-amber-halo)"/>
+    <path d="M23.5 12.2a8.2 8.2 0 1 0 5.3 13.8 6.8 6.8 0 0 1-5.3-13.8z" fill="#8C4A08"/>
+    <text x="52" y="27" fill="#1A202E" font-family="Quicksand, Nunito, -apple-system, BlinkMacSystemFont, sans-serif" font-size="22" font-weight="700">Mireya</text>
+  </g>
+
+  <!-- Nav Items -->
+  <g font-family="Nunito, -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="600">
+    <!-- Sounds (Active) -->
+    <g transform="translate(18, 96)">
+      <rect width="176" height="48" rx="16" fill="url(#l-box)" stroke="#FFCC7A" stroke-width="1.2" filter="url(#l-shadow-sm)"/>
+      <rect width="176" height="48" rx="16" fill="url(#l-glow-bloom)"/>
+      <circle cx="26" cy="24" r="13" fill="url(#l-knob-lit)" filter="url(#l-amber-halo)"/>
+      <g stroke="#8C4A08" stroke-width="1.8" stroke-linecap="round">
+        <line x1="21" y1="21" x2="31" y2="21"/><line x1="21" y1="27" x2="31" y2="27"/>
+        <circle cx="28" cy="21" r="1.5" fill="#8C4A08"/><circle cx="24" cy="27" r="1.5" fill="#8C4A08"/>
+      </g>
+      <text x="50" y="29" fill="#1A202E">Sounds</text>
+    </g>
+    <g transform="translate(18, 156)">
+      <rect width="176" height="48" rx="16" fill="url(#l-box)" stroke="#D1D8E3" stroke-width="1" filter="url(#l-shadow-sm)"/>
+      <circle cx="26" cy="24" r="8" fill="none" stroke="#5C6578" stroke-width="1.7"/>
+      <polygon points="24,22 30,20 28,26 22,28" fill="#5C6578"/>
+      <text x="50" y="29" fill="#5C6578">Scenes</text>
+    </g>
+    <g transform="translate(18, 216)">
+      <rect width="176" height="48" rx="16" fill="url(#l-box)" stroke="#D1D8E3" stroke-width="1" filter="url(#l-shadow-sm)"/>
+      <path d="M18 22h11a3 3 0 1 0-3-3M18 26h14a2.5 2.5 0 1 1-2.5 2.5" fill="none" stroke="#5C6578" stroke-width="1.7" stroke-linecap="round"/>
+      <text x="50" y="29" fill="#5C6578">Meditate</text>
+    </g>
+    <g transform="translate(18, 276)">
+      <rect width="176" height="48" rx="16" fill="url(#l-box)" stroke="#D1D8E3" stroke-width="1" filter="url(#l-shadow-sm)"/>
+      <path d="M26 16l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="none" stroke="#5C6578" stroke-width="1.6" stroke-linejoin="round"/>
+      <text x="50" y="29" fill="#5C6578">Theme &amp; APK</text>
+    </g>
+  </g>
+
+  <!-- Rail Bottom Controls -->
+  <g transform="translate(18, 600)" font-family="Nunito, -apple-system, sans-serif" font-size="13" font-weight="600">
+    <rect width="176" height="44" rx="22" fill="url(#l-box)" stroke="#D1D8E3" stroke-width="1" filter="url(#l-shadow-sm)"/>
+    <path d="M29 16a6 6 0 1 0 4 10 5 5 0 0 1-4-10z" fill="none" stroke="#1A202E" stroke-width="1.6"/>
+    <text x="48" y="27" fill="#1A202E">Dark Mode</text>
+  </g>
+  <g transform="translate(18, 656)" font-family="Nunito, -apple-system, sans-serif" font-size="12.5" font-weight="600">
+    <rect width="176" height="42" rx="21" fill="url(#l-box)" stroke="#D1D8E3" stroke-width="1" filter="url(#l-shadow-sm)"/>
+    <text x="88" y="26" text-anchor="middle" fill="#1A202E">Install / APK</text>
+  </g>
+
+  <!-- Center Pane Header -->
+  <g transform="translate(248, 34)">
+    <text x="0" y="26" fill="#1A202E" font-family="Quicksand, Nunito, -apple-system, sans-serif" font-size="26" font-weight="700">Sleep &amp; Meditation Sounds</text>
+    <text x="0" y="50" fill="#5C6578" font-family="Nunito, -apple-system, sans-serif" font-size="13.5">Tap switches to layer multiple sounds · 18 offline instruments</text>
+    <text x="612" y="48" text-anchor="end" fill="#4660B8" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600">2 active sounds</text>
+  </g>
+
+  <!-- 3D Porcelain Category Tabs -->
+  <g transform="translate(248, 108)" font-family="Nunito, -apple-system, sans-serif" font-size="12.5" font-weight="600">
+    <g>
+      <rect width="112" height="40" rx="20" fill="url(#l-box)" stroke="#FFCC7A" stroke-width="1.2" filter="url(#l-shadow-sm)"/>
+      <text x="18" y="25" fill="#1A202E">All Sounds</text>
+      <circle cx="94" cy="20" r="5" fill="url(#l-knob-lit)" filter="url(#l-amber-halo)"/>
+    </g>
+    <g transform="translate(124, 0)">
+      <rect width="116" height="40" rx="20" fill="url(#l-box)" stroke="#D1D8E3" stroke-width="1" filter="url(#l-shadow-sm)"/>
+      <text x="58" y="25" text-anchor="middle" fill="#1A202E">Colored Noise</text>
+    </g>
+    <g transform="translate(252, 0)">
+      <rect width="112" height="40" rx="20" fill="url(#l-box)" stroke="#D1D8E3" stroke-width="1" filter="url(#l-shadow-sm)"/>
+      <text x="56" y="25" text-anchor="middle" fill="#1A202E">Rain &amp; Storm</text>
+    </g>
+    <g transform="translate(376, 0)">
+      <rect width="84" height="40" rx="20" fill="url(#l-box)" stroke="#D1D8E3" stroke-width="1" filter="url(#l-shadow-sm)"/>
+      <text x="42" y="25" text-anchor="middle" fill="#1A202E">Nature</text>
+    </g>
+    <g transform="translate(472, 0)">
+      <rect width="122" height="40" rx="20" fill="url(#l-box)" stroke="#D1D8E3" stroke-width="1" filter="url(#l-shadow-sm)"/>
+      <text x="61" y="25" text-anchor="middle" fill="#1A202E">Comfort &amp; Zen</text>
+    </g>
+  </g>
+
+  <!-- 3D Sound Switch Grid -->
+  <!-- Row 1 -->
+  <g transform="translate(248, 170)">
+    <rect width="194" height="152" rx="26" fill="url(#l-box)" stroke="#D1D8E3" stroke-width="1" filter="url(#l-shadow)"/>
+    <text x="18" y="34" fill="#1A202E" font-family="Quicksand, sans-serif" font-size="15.5" font-weight="700">White Noise</text>
+    <text x="18" y="54" fill="#5C6578" font-family="Nunito, sans-serif" font-size="11.5">Full-spectrum masking</text>
+    <circle cx="156" cy="38" r="21" fill="url(#l-knob)" stroke="#D1D8E3" stroke-width="1" filter="url(#l-shadow-sm)"/>
+    <g stroke="#1A202E" stroke-width="1.8" stroke-linecap="round">
+      <line x1="148" y1="35" x2="148" y2="41"/><line x1="153" y1="31" x2="153" y2="45"/><line x1="158" y1="33" x2="158" y2="43"/><line x1="163" y1="36" x2="163" y2="40"/>
+    </g>
+    <text x="18" y="132" fill="#5C6578" font-family="Nunito, sans-serif" font-size="11">Silky steady hiss</text>
+    <text x="176" y="132" text-anchor="end" fill="#5C6578" opacity="0.7" font-family="JetBrains Mono, monospace" font-size="11">Off</text>
+  </g>
+
+  <g transform="translate(458, 170)">
+    <rect width="194" height="152" rx="26" fill="url(#l-box)" stroke="#D1D8E3" stroke-width="1" filter="url(#l-shadow)"/>
+    <text x="18" y="34" fill="#1A202E" font-family="Quicksand, sans-serif" font-size="15.5" font-weight="700">Pink Noise</text>
+    <text x="18" y="54" fill="#5C6578" font-family="Nunito, sans-serif" font-size="11.5">Balanced 1/f drop-off</text>
+    <circle cx="156" cy="38" r="21" fill="url(#l-knob)" stroke="#D1D8E3" stroke-width="1" filter="url(#l-shadow-sm)"/>
+    <circle cx="156" cy="38" r="3" fill="#1A202E"/>
+    <path d="M149 33a9 9 0 0 0 0 10M163 33a9 9 0 0 1 0 10" fill="none" stroke="#1A202E" stroke-width="1.6" stroke-linecap="round"/>
+    <text x="18" y="132" fill="#5C6578" font-family="Nunito, sans-serif" font-size="11">Deep sleep steady</text>
+    <text x="176" y="132" text-anchor="end" fill="#5C6578" opacity="0.7" font-family="JetBrains Mono, monospace" font-size="11">Off</text>
+  </g>
+
+  <!-- Ocean Waves (ACTIVE WITH WARM CERAMIC GLOW) -->
+  <g transform="translate(668, 170)">
+    <rect width="194" height="152" rx="26" fill="url(#l-box)" stroke="#FFCC7A" stroke-width="1.3" filter="url(#l-shadow)"/>
+    <rect width="194" height="152" rx="26" fill="url(#l-glow-bloom)"/>
+    <text x="18" y="34" fill="#1A202E" font-family="Quicksand, sans-serif" font-size="15.5" font-weight="700">Ocean Waves</text>
+    <text x="18" y="54" fill="#5C6578" font-family="Nunito, sans-serif" font-size="11.5">Slow surf on dark sand</text>
+    <circle cx="156" cy="38" r="22" fill="url(#l-knob-lit)" stroke="#FFFFFF" stroke-width="1.2" filter="url(#l-amber-halo)"/>
+    <path d="M147 36q4-4 9 0t9 0M147 42q4-4 9 0t9 0" fill="none" stroke="#8C4A08" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="18" y1="100" x2="176" y2="100" stroke="#D7DFEA" stroke-width="1"/>
+    <rect x="18" y="119" width="122" height="10" rx="5" fill="#DFE5EE" stroke="#C8D1DF" stroke-width="1"/>
+    <rect x="19" y="120" width="88" height="8" rx="4" fill="#FFCC7A"/>
+    <circle cx="107" cy="124" r="10.5" fill="url(#l-knob)" stroke="#C6D0DE" stroke-width="1.4" filter="url(#l-shadow-sm)"/>
+    <text x="176" y="128" text-anchor="end" fill="#1A202E" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600">72%</text>
+  </g>
+
+  <!-- Row 2 -->
+  <!-- Hearth Fire (ACTIVE WITH WARM CERAMIC GLOW) -->
+  <g transform="translate(248, 340)">
+    <rect width="194" height="152" rx="26" fill="url(#l-box)" stroke="#FFCC7A" stroke-width="1.3" filter="url(#l-shadow)"/>
+    <rect width="194" height="152" rx="26" fill="url(#l-glow-bloom)"/>
+    <text x="18" y="34" fill="#1A202E" font-family="Quicksand, sans-serif" font-size="15.5" font-weight="700">Hearth Fire</text>
+    <text x="18" y="54" fill="#5C6578" font-family="Nunito, sans-serif" font-size="11.5">Warm glowing embers</text>
+    <circle cx="156" cy="38" r="22" fill="url(#l-knob-lit)" stroke="#FFFFFF" stroke-width="1.2" filter="url(#l-amber-halo)"/>
+    <path d="M156 29c4 4 6 7 6 10a6 6 0 1 1-12 0c0-2 1.5-4 3-6 0 2 1.5 3 2.5 3 0-2.5.5-5 .5-7z" fill="none" stroke="#8C4A08" stroke-width="1.8" stroke-linejoin="round"/>
+    <line x1="18" y1="100" x2="176" y2="100" stroke="#D7DFEA" stroke-width="1"/>
+    <rect x="18" y="119" width="122" height="10" rx="5" fill="#DFE5EE" stroke="#C8D1DF" stroke-width="1"/>
+    <rect x="19" y="120" width="72" height="8" rx="4" fill="#FFCC7A"/>
+    <circle cx="91" cy="124" r="10.5" fill="url(#l-knob)" stroke="#C6D0DE" stroke-width="1.4" filter="url(#l-shadow-sm)"/>
+    <text x="176" y="128" text-anchor="end" fill="#1A202E" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600">58%</text>
+  </g>
+
+  <g transform="translate(458, 340)">
+    <rect width="194" height="152" rx="26" fill="url(#l-box)" stroke="#D1D8E3" stroke-width="1" filter="url(#l-shadow)"/>
+    <text x="18" y="34" fill="#1A202E" font-family="Quicksand, sans-serif" font-size="15.5" font-weight="700">Pine Wind</text>
+    <text x="18" y="54" fill="#5C6578" font-family="Nunito, sans-serif" font-size="11.5">Breeze through evergreens</text>
+    <circle cx="156" cy="38" r="21" fill="url(#l-knob)" stroke="#D1D8E3" stroke-width="1" filter="url(#l-shadow-sm)"/>
+    <path d="M148 36h12a3 3 0 1 0-3-3M148 41h15a2.5 2.5 0 1 1-2.5 2.5" fill="none" stroke="#1A202E" stroke-width="1.7" stroke-linecap="round"/>
+    <text x="18" y="132" fill="#5C6578" font-family="Nunito, sans-serif" font-size="11">Sweeping currents</text>
+    <text x="176" y="132" text-anchor="end" fill="#5C6578" opacity="0.7" font-family="JetBrains Mono, monospace" font-size="11">Off</text>
+  </g>
+
+  <g transform="translate(668, 340)">
+    <rect width="194" height="152" rx="26" fill="url(#l-box)" stroke="#D1D8E3" stroke-width="1" filter="url(#l-shadow)"/>
+    <text x="18" y="34" fill="#1A202E" font-family="Quicksand, sans-serif" font-size="15.5" font-weight="700">Singing Bowl</text>
+    <text x="18" y="54" fill="#5C6578" font-family="Nunito, sans-serif" font-size="11.5">Resonant bronze tones</text>
+    <circle cx="156" cy="38" r="21" fill="url(#l-knob)" stroke="#D1D8E3" stroke-width="1" filter="url(#l-shadow-sm)"/>
+    <path d="M150 42h12m-10-2a4 4 0 0 1 8 0v2h-8z" fill="none" stroke="#1A202E" stroke-width="1.7" stroke-linecap="round"/>
+    <text x="18" y="132" fill="#5C6578" font-family="Nunito, sans-serif" font-size="11">174 Hz shimmer</text>
+    <text x="176" y="132" text-anchor="end" fill="#5C6578" opacity="0.7" font-family="JetBrains Mono, monospace" font-size="11">Off</text>
+  </g>
+
+  <!-- Row 3 -->
+  <g transform="translate(248, 510)">
+    <rect width="194" height="152" rx="26" fill="url(#l-box)" stroke="#D1D8E3" stroke-width="1" filter="url(#l-shadow)"/>
+    <text x="18" y="34" fill="#1A202E" font-family="Quicksand, sans-serif" font-size="15.5" font-weight="700">Gentle Rain</text>
+    <text x="18" y="54" fill="#5C6578" font-family="Nunito, sans-serif" font-size="11.5">Steady evening drizzle</text>
+    <circle cx="156" cy="38" r="21" fill="url(#l-knob)" stroke="#D1D8E3" stroke-width="1" filter="url(#l-shadow-sm)"/>
+    <path d="M149 39a4.5 4.5 0 0 1 .7-8.9 5.5 5.5 0 0 1 10.6 1.4 3.5 3.5 0 0 1 .2 7.5z" fill="none" stroke="#1A202E" stroke-width="1.7"/>
+    <text x="18" y="132" fill="#5C6578" font-family="Nunito, sans-serif" font-size="11">Soft rhythmic patter</text>
+    <text x="176" y="132" text-anchor="end" fill="#5C6578" opacity="0.7" font-family="JetBrains Mono, monospace" font-size="11">Off</text>
+  </g>
+
+  <g transform="translate(458, 510)">
+    <rect width="194" height="152" rx="26" fill="url(#l-box)" stroke="#D1D8E3" stroke-width="1" filter="url(#l-shadow)"/>
+    <text x="18" y="34" fill="#1A202E" font-family="Quicksand, sans-serif" font-size="15.5" font-weight="700">Bedroom Fan</text>
+    <text x="18" y="54" fill="#5C6578" font-family="Nunito, sans-serif" font-size="11.5">Oscillating airflow hum</text>
+    <circle cx="156" cy="38" r="21" fill="url(#l-knob)" stroke="#D1D8E3" stroke-width="1" filter="url(#l-shadow-sm)"/>
+    <circle cx="156" cy="38" r="7" fill="none" stroke="#1A202E" stroke-width="1.6"/>
+    <circle cx="156" cy="38" r="2" fill="#1A202E"/>
+    <text x="18" y="132" fill="#5C6578" font-family="Nunito, sans-serif" font-size="11">Steady 60 Hz purr</text>
+    <text x="176" y="132" text-anchor="end" fill="#5C6578" opacity="0.7" font-family="JetBrains Mono, monospace" font-size="11">Off</text>
+  </g>
+
+  <g transform="translate(668, 510)">
+    <rect width="194" height="152" rx="26" fill="url(#l-box)" stroke="#D1D8E3" stroke-width="1" filter="url(#l-shadow)"/>
+    <text x="18" y="34" fill="#1A202E" font-family="Quicksand, sans-serif" font-size="15.5" font-weight="700">Delta Sleep</text>
+    <text x="18" y="54" fill="#5C6578" font-family="Nunito, sans-serif" font-size="11.5">2.5 Hz binaural wave</text>
+    <circle cx="156" cy="38" r="21" fill="url(#l-knob)" stroke="#D1D8E3" stroke-width="1" filter="url(#l-shadow-sm)"/>
+    <path d="M158 32a6 6 0 1 0 4 10 5 5 0 0 1-4-10z" fill="none" stroke="#1A202E" stroke-width="1.7"/>
+    <text x="18" y="132" fill="#4660B8" font-family="Nunito, sans-serif" font-size="11" font-weight="600">Headphones recommended</text>
+  </g>
+
+  <!-- Right Detail Pane -->
+  <rect x="896" y="0" width="384" height="720" rx="20" fill="#F7F9FC"/>
+  <rect x="896" y="0" width="24" height="720" fill="#F7F9FC"/>
+  <line x1="896" y1="0" x2="896" y2="720" stroke="#D7DFEA" stroke-width="1"/>
+
+  <g transform="translate(924, 30)">
+    <text x="0" y="22" fill="#1A202E" font-family="Quicksand, sans-serif" font-size="19" font-weight="700">Active Mix</text>
+    <text x="0" y="42" fill="#5C6578" font-family="Nunito, sans-serif" font-size="12">2 layers · Playing offline</text>
+    <rect x="218" y="4" width="110" height="38" rx="19" fill="url(#l-box)" stroke="#D1D8E3" stroke-width="1" filter="url(#l-shadow-sm)"/>
+    <text x="273" y="27" text-anchor="middle" fill="#1A202E" font-family="Nunito, sans-serif" font-size="12" font-weight="600">Nightstand</text>
+  </g>
+
+  <!-- 3D Transport Deck -->
+  <g transform="translate(924, 92)">
+    <rect width="328" height="214" rx="28" fill="url(#l-box)" stroke="#D1D8E3" stroke-width="1" filter="url(#l-shadow)"/>
+    <rect x="18" y="18" width="292" height="58" rx="16" fill="#DFE5EE" stroke="#C8D1DF" stroke-width="1"/>
+    <g fill="url(#l-bar-glow)">
+      <rect x="34" y="41" width="7" height="12" rx="3.5" opacity="0.7"/>
+      <rect x="49" y="33" width="7" height="28" rx="3.5" opacity="0.85"/>
+      <rect x="64" y="27" width="7" height="40" rx="3.5"/>
+      <rect x="79" y="31" width="7" height="32" rx="3.5" opacity="0.9"/>
+      <rect x="94" y="37" width="7" height="20" rx="3.5" opacity="0.8"/>
+      <rect x="109" y="25" width="7" height="44" rx="3.5"/>
+      <rect x="124" y="29" width="7" height="36" rx="3.5" opacity="0.92"/>
+      <rect x="139" y="35" width="7" height="24" rx="3.5" opacity="0.82"/>
+      <rect x="154" y="24" width="7" height="46" rx="3.5"/>
+      <rect x="169" y="28" width="7" height="38" rx="3.5"/>
+      <rect x="184" y="34" width="7" height="26" rx="3.5" opacity="0.85"/>
+      <rect x="199" y="26" width="7" height="42" rx="3.5"/>
+      <rect x="214" y="32" width="7" height="30" rx="3.5" opacity="0.9"/>
+      <rect x="229" y="38" width="7" height="18" rx="3.5" opacity="0.78"/>
+      <rect x="244" y="30" width="7" height="34" rx="3.5" opacity="0.88"/>
+      <rect x="259" y="36" width="7" height="22" rx="3.5" opacity="0.8"/>
+      <rect x="274" y="40" width="7" height="14" rx="3.5" opacity="0.7"/>
+      <rect x="289" y="42" width="7" height="10" rx="3.5" opacity="0.6"/>
+    </g>
+
+    <rect x="18" y="92" width="232" height="48" rx="24" fill="url(#l-btn-pri)" filter="url(#l-pri-shadow)"/>
+    <text x="134" y="121" text-anchor="middle" fill="#FFFFFF" font-family="Quicksand, sans-serif" font-size="14.5" font-weight="700">Pause</text>
+    <circle cx="286" cy="116" r="24" fill="url(#l-knob)" stroke="#D1D8E3" stroke-width="1" filter="url(#l-shadow-sm)"/>
+    <path d="M281 116a6 6 0 1 1 2 4.5" fill="none" stroke="#5C6578" stroke-width="1.8" stroke-linecap="round"/>
+
+    <circle cx="34" cy="176" r="16" fill="url(#l-knob)" stroke="#D1D8E3" stroke-width="1"/>
+    <rect x="64" y="171" width="204" height="10" rx="5" fill="#DFE5EE" stroke="#C8D1DF" stroke-width="1"/>
+    <rect x="65" y="172" width="160" height="8" rx="4" fill="#FFCC7A"/>
+    <circle cx="225" cy="176" r="11" fill="url(#l-knob)" stroke="#C6D0DE" stroke-width="1.5" filter="url(#l-shadow-sm)"/>
+    <text x="310" y="180" text-anchor="end" fill="#5C6578" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="600">80%</text>
+  </g>
+
+  <!-- Sleep Timer Section -->
+  <g transform="translate(924, 334)">
+    <text x="0" y="16" fill="#1A202E" font-family="Quicksand, sans-serif" font-size="14.5" font-weight="700">Sleep Timer</text>
+    <text x="328" y="16" text-anchor="end" fill="#5C6578" font-family="JetBrains Mono, monospace" font-size="11.5">Stops in 29:42</text>
+
+    <g transform="translate(0, 28)">
+      <rect width="328" height="86" rx="22" fill="url(#l-box)" stroke="#FFCC7A" stroke-width="1.2" filter="url(#l-shadow-sm)"/>
+      <rect width="328" height="86" rx="22" fill="url(#l-glow-bloom)"/>
+      <text x="18" y="34" fill="#1A202E" font-family="JetBrains Mono, monospace" font-size="24" font-weight="600">29:42</text>
+      <text x="18" y="52" fill="#5C6578" font-family="Nunito, sans-serif" font-size="11">Gentle 30s volume fade-out</text>
+      <rect x="200" y="16" width="52" height="32" rx="16" fill="url(#l-box)" stroke="#D1D8E3" stroke-width="1"/>
+      <text x="226" y="36" text-anchor="middle" fill="#1A202E" font-family="Nunito, sans-serif" font-size="11.5" font-weight="600">+ 5m</text>
+      <rect x="260" y="16" width="54" height="32" rx="16" fill="url(#l-box)" stroke="#D1D8E3" stroke-width="1"/>
+      <text x="287" y="36" text-anchor="middle" fill="#5C6578" font-family="Nunito, sans-serif" font-size="11.5" font-weight="600">Cancel</text>
+      <rect x="18" y="64" width="292" height="8" rx="4" fill="#DFE5EE"/>
+      <rect x="19" y="65" width="248" height="6" rx="3" fill="#FFCC7A"/>
+    </g>
+
+    <g transform="translate(0, 128)" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="600">
+      <rect x="0" y="0" width="76" height="38" rx="19" fill="url(#l-box)" stroke="#D1D8E3" stroke-width="1" filter="url(#l-shadow-sm)"/>
+      <text x="38" y="23" text-anchor="middle" fill="#1A202E">Off</text>
+      <rect x="84" y="0" width="76" height="38" rx="19" fill="url(#l-box)" stroke="#D1D8E3" stroke-width="1" filter="url(#l-shadow-sm)"/>
+      <text x="122" y="23" text-anchor="middle" fill="#1A202E">15m</text>
+      <rect x="168" y="0" width="76" height="38" rx="19" fill="url(#l-box)" stroke="#FFCC7A" stroke-width="1.2" filter="url(#l-shadow-sm)"/>
+      <text x="206" y="23" text-anchor="middle" fill="#1A202E">30m</text>
+      <rect x="252" y="0" width="76" height="38" rx="19" fill="url(#l-box)" stroke="#D1D8E3" stroke-width="1" filter="url(#l-shadow-sm)"/>
+      <text x="290" y="23" text-anchor="middle" fill="#1A202E">45m</text>
+
+      <rect x="0" y="48" width="76" height="38" rx="19" fill="url(#l-box)" stroke="#D1D8E3" stroke-width="1" filter="url(#l-shadow-sm)"/>
+      <text x="38" y="71" text-anchor="middle" fill="#1A202E">60m</text>
+      <rect x="84" y="48" width="76" height="38" rx="19" fill="url(#l-box)" stroke="#D1D8E3" stroke-width="1" filter="url(#l-shadow-sm)"/>
+      <text x="122" y="71" text-anchor="middle" fill="#1A202E">90m</text>
+      <rect x="168" y="48" width="76" height="38" rx="19" fill="url(#l-box)" stroke="#D1D8E3" stroke-width="1" filter="url(#l-shadow-sm)"/>
+      <text x="206" y="71" text-anchor="middle" fill="#1A202E">2h</text>
+      <rect x="252" y="48" width="76" height="38" rx="19" fill="url(#l-box)" stroke="#D1D8E3" stroke-width="1" filter="url(#l-shadow-sm)"/>
+      <text x="290" y="71" text-anchor="middle" fill="#4660B8">Custom</text>
+    </g>
+  </g>
+
+  <g transform="translate(924, 578)">
+    <text x="0" y="14" fill="#1A202E" font-family="Quicksand, sans-serif" font-size="14" font-weight="700">Sound Layers</text>
+    <rect x="0" y="26" width="328" height="44" rx="20" fill="url(#l-box)" stroke="#D1D8E3" stroke-width="1" filter="url(#l-shadow-sm)"/>
+    <circle cx="24" cy="48" r="12" fill="url(#l-knob-lit)"/>
+    <text x="46" y="53" fill="#1A202E" font-family="Quicksand, sans-serif" font-size="13" font-weight="700">Ocean Waves</text>
+    <text x="310" y="53" text-anchor="end" fill="#5C6578" font-family="JetBrains Mono, monospace" font-size="11.5">72%</text>
+
+    <rect x="0" y="78" width="328" height="44" rx="20" fill="url(#l-box)" stroke="#D1D8E3" stroke-width="1" filter="url(#l-shadow-sm)"/>
+    <circle cx="24" cy="100" r="12" fill="url(#l-knob-lit)"/>
+    <text x="46" y="105" fill="#1A202E" font-family="Quicksand, sans-serif" font-size="13" font-weight="700">Hearth Fire</text>
+    <text x="310" y="105" text-anchor="end" fill="#5C6578" font-family="JetBrains Mono, monospace" font-size="11.5">58%</text>
+  </g>
+</svg>

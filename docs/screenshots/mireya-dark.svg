@@ -1,0 +1,371 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Mireya Dark Mode Dual-Pane Application Snapshot">
+  <defs>
+    <!-- Canvas & Surface Gradients -->
+    <linearGradient id="d-box" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#283044"/>
+      <stop offset="58%" stop-color="#1F2536"/>
+      <stop offset="100%" stop-color="#171C29"/>
+    </linearGradient>
+    <linearGradient id="d-box-lit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2B3247"/>
+      <stop offset="58%" stop-color="#212638"/>
+      <stop offset="100%" stop-color="#181D2B"/>
+    </linearGradient>
+    <radialGradient id="d-glow-bloom" cx="84%" cy="32%" r="55%">
+      <stop offset="0%" stop-color="#FFB24C" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#FFB24C" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#FFB24C" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="d-knob-lit" cx="38%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#FFF4D2"/>
+      <stop offset="100%" stop-color="#FFBE66"/>
+    </radialGradient>
+    <linearGradient id="d-knob" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2C354A"/>
+      <stop offset="100%" stop-color="#181D2B"/>
+    </linearGradient>
+    <linearGradient id="d-btn-pri" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#B8CAFF"/>
+      <stop offset="100%" stop-color="#8CA8FA"/>
+    </linearGradient>
+    <linearGradient id="d-bar-glow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFE6A8"/>
+      <stop offset="100%" stop-color="#F5A642"/>
+    </linearGradient>
+
+    <!-- 3D Shadows & Luminous Halos -->
+    <filter id="d-shadow" x="-15%" y="-15%" width="130%" height="145%">
+      <feDropShadow dx="0" dy="3" stdDeviation="0" flood-color="#0B0E16" flood-opacity="1"/>
+      <feDropShadow dx="0" dy="10" stdDeviation="8" flood-color="#000000" flood-opacity="0.5"/>
+    </filter>
+    <filter id="d-shadow-sm" x="-20%" y="-20%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="2.5" stdDeviation="0" flood-color="#0B0E16" flood-opacity="1"/>
+      <feDropShadow dx="0" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.42"/>
+    </filter>
+    <filter id="d-amber-halo" x="-60%" y="-60%" width="220%" height="220%">
+      <feDropShadow dx="0" dy="0" stdDeviation="10" flood-color="#FFB24C" flood-opacity="0.65"/>
+    </filter>
+    <filter id="d-pri-shadow" x="-15%" y="-20%" width="130%" height="160%">
+      <feDropShadow dx="0" dy="3" stdDeviation="0" flood-color="#5B78D6" flood-opacity="1"/>
+      <feDropShadow dx="0" dy="10" stdDeviation="9" flood-color="#8CA8FA" flood-opacity="0.32"/>
+    </filter>
+  </defs>
+
+  <!-- Main Canvas -->
+  <rect width="1280" height="720" rx="20" fill="#11151E"/>
+
+  <!-- Left Navigation Rail -->
+  <rect x="0" y="0" width="212" height="720" rx="20" fill="#181D29"/>
+  <rect x="192" y="0" width="20" height="720" fill="#181D29"/>
+  <line x1="212" y1="0" x2="212" y2="720" stroke="#272F43" stroke-width="1"/>
+
+  <!-- Brand Logo -->
+  <g transform="translate(24, 28)">
+    <circle cx="20" cy="20" r="20" fill="url(#d-knob-lit)" filter="url(#d-amber-halo)"/>
+    <path d="M23.5 12.2a8.2 8.2 0 1 0 5.3 13.8 6.8 6.8 0 0 1-5.3-13.8z" fill="#592C03"/>
+    <text x="52" y="27" fill="#EDF1FA" font-family="Quicksand, Nunito, -apple-system, BlinkMacSystemFont, sans-serif" font-size="22" font-weight="700">Mireya</text>
+  </g>
+
+  <!-- Nav Items -->
+  <g font-family="Nunito, -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="600">
+    <!-- Sounds (Active) -->
+    <g transform="translate(18, 96)">
+      <rect width="176" height="48" rx="16" fill="url(#d-box-lit)" stroke="#FFBE66" stroke-width="1" filter="url(#d-shadow-sm)"/>
+      <rect width="176" height="48" rx="16" fill="url(#d-glow-bloom)"/>
+      <circle cx="26" cy="24" r="13" fill="url(#d-knob-lit)" filter="url(#d-amber-halo)"/>
+      <g stroke="#592C03" stroke-width="1.8" stroke-linecap="round">
+        <line x1="21" y1="21" x2="31" y2="21"/><line x1="21" y1="27" x2="31" y2="27"/>
+        <circle cx="28" cy="21" r="1.5" fill="#592C03"/><circle cx="24" cy="27" r="1.5" fill="#592C03"/>
+      </g>
+      <text x="50" y="29" fill="#EDF1FA">Sounds</text>
+    </g>
+    <!-- Scenes -->
+    <g transform="translate(18, 156)">
+      <rect width="176" height="48" rx="16" fill="url(#d-box)" stroke="#2A3248" stroke-width="1" filter="url(#d-shadow-sm)"/>
+      <circle cx="26" cy="24" r="8" fill="none" stroke="#9AA5BE" stroke-width="1.7"/>
+      <polygon points="24,22 30,20 28,26 22,28" fill="#9AA5BE"/>
+      <text x="50" y="29" fill="#9AA5BE">Scenes</text>
+    </g>
+    <!-- Meditate -->
+    <g transform="translate(18, 216)">
+      <rect width="176" height="48" rx="16" fill="url(#d-box)" stroke="#2A3248" stroke-width="1" filter="url(#d-shadow-sm)"/>
+      <path d="M18 22h11a3 3 0 1 0-3-3M18 26h14a2.5 2.5 0 1 1-2.5 2.5" fill="none" stroke="#9AA5BE" stroke-width="1.7" stroke-linecap="round"/>
+      <text x="50" y="29" fill="#9AA5BE">Meditate</text>
+    </g>
+    <!-- Theme & APK -->
+    <g transform="translate(18, 276)">
+      <rect width="176" height="48" rx="16" fill="url(#d-box)" stroke="#2A3248" stroke-width="1" filter="url(#d-shadow-sm)"/>
+      <path d="M26 16l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="none" stroke="#9AA5BE" stroke-width="1.6" stroke-linejoin="round"/>
+      <text x="50" y="29" fill="#9AA5BE">Theme &amp; APK</text>
+    </g>
+  </g>
+
+  <!-- Rail Bottom Controls -->
+  <g transform="translate(18, 600)" font-family="Nunito, -apple-system, sans-serif" font-size="13" font-weight="600">
+    <rect width="176" height="44" rx="22" fill="url(#d-box)" stroke="#2A3248" stroke-width="1" filter="url(#d-shadow-sm)"/>
+    <circle cx="28" cy="22" r="4.5" fill="none" stroke="#EDF1FA" stroke-width="1.6"/>
+    <text x="48" y="27" fill="#EDF1FA">Light Mode</text>
+  </g>
+  <g transform="translate(18, 656)" font-family="Nunito, -apple-system, sans-serif" font-size="12.5" font-weight="600">
+    <rect width="176" height="42" rx="21" fill="url(#d-box)" stroke="#2A3248" stroke-width="1" filter="url(#d-shadow-sm)"/>
+    <text x="88" y="26" text-anchor="middle" fill="#EDF1FA">Install / APK</text>
+  </g>
+
+  <!-- Center Pane Header -->
+  <g transform="translate(248, 34)">
+    <text x="0" y="26" fill="#EDF1FA" font-family="Quicksand, Nunito, -apple-system, sans-serif" font-size="26" font-weight="700">Sleep &amp; Meditation Sounds</text>
+    <text x="0" y="50" fill="#9AA5BE" font-family="Nunito, -apple-system, sans-serif" font-size="13.5">Tap switches to layer multiple sounds · 18 offline instruments</text>
+    <text x="612" y="48" text-anchor="end" fill="#A6BCFF" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600">2 active sounds</text>
+  </g>
+
+  <!-- 3D Category Tabs -->
+  <g transform="translate(248, 108)" font-family="Nunito, -apple-system, sans-serif" font-size="12.5" font-weight="600">
+    <g>
+      <rect width="112" height="40" rx="20" fill="url(#d-box-lit)" stroke="#FFBE66" stroke-width="1" filter="url(#d-shadow-sm)"/>
+      <text x="18" y="25" fill="#EDF1FA">All Sounds</text>
+      <circle cx="94" cy="20" r="5" fill="url(#d-knob-lit)" filter="url(#d-amber-halo)"/>
+    </g>
+    <g transform="translate(124, 0)">
+      <rect width="116" height="40" rx="20" fill="url(#d-box)" stroke="#2B3349" stroke-width="1" filter="url(#d-shadow-sm)"/>
+      <text x="58" y="25" text-anchor="middle" fill="#EDF1FA">Colored Noise</text>
+    </g>
+    <g transform="translate(252, 0)">
+      <rect width="112" height="40" rx="20" fill="url(#d-box)" stroke="#2B3349" stroke-width="1" filter="url(#d-shadow-sm)"/>
+      <text x="56" y="25" text-anchor="middle" fill="#EDF1FA">Rain &amp; Storm</text>
+    </g>
+    <g transform="translate(376, 0)">
+      <rect width="84" height="40" rx="20" fill="url(#d-box)" stroke="#2B3349" stroke-width="1" filter="url(#d-shadow-sm)"/>
+      <text x="42" y="25" text-anchor="middle" fill="#EDF1FA">Nature</text>
+    </g>
+    <g transform="translate(472, 0)">
+      <rect width="122" height="40" rx="20" fill="url(#d-box)" stroke="#2B3349" stroke-width="1" filter="url(#d-shadow-sm)"/>
+      <text x="61" y="25" text-anchor="middle" fill="#EDF1FA">Comfort &amp; Zen</text>
+    </g>
+  </g>
+
+  <!-- 3D Sound Switch Grid (3 cols x 3 rows) -->
+  <!-- Row 1 -->
+  <!-- White Noise (Off) -->
+  <g transform="translate(248, 170)">
+    <rect width="194" height="152" rx="26" fill="url(#d-box)" stroke="#2A3248" stroke-width="1" filter="url(#d-shadow)"/>
+    <line x1="20" y1="1.5" x2="174" y2="1.5" stroke="#ffffff" stroke-opacity="0.11" stroke-width="1.2"/>
+    <text x="18" y="34" fill="#EDF1FA" font-family="Quicksand, sans-serif" font-size="15.5" font-weight="700">White Noise</text>
+    <text x="18" y="54" fill="#9AA5BE" font-family="Nunito, sans-serif" font-size="11.5">Full-spectrum masking</text>
+    <circle cx="156" cy="38" r="21" fill="url(#d-knob)" stroke="#313B55" stroke-width="1" filter="url(#d-shadow-sm)"/>
+    <g stroke="#EDF1FA" stroke-width="1.8" stroke-linecap="round">
+      <line x1="148" y1="35" x2="148" y2="41"/><line x1="153" y1="31" x2="153" y2="45"/><line x1="158" y1="33" x2="158" y2="43"/><line x1="163" y1="36" x2="163" y2="40"/>
+    </g>
+    <text x="18" y="132" fill="#9AA5BE" font-family="Nunito, sans-serif" font-size="11">Silky steady hiss</text>
+    <text x="176" y="132" text-anchor="end" fill="#9AA5BE" opacity="0.65" font-family="JetBrains Mono, monospace" font-size="11">Off</text>
+  </g>
+
+  <!-- Pink Noise (Off) -->
+  <g transform="translate(458, 170)">
+    <rect width="194" height="152" rx="26" fill="url(#d-box)" stroke="#2A3248" stroke-width="1" filter="url(#d-shadow)"/>
+    <line x1="20" y1="1.5" x2="174" y2="1.5" stroke="#ffffff" stroke-opacity="0.11" stroke-width="1.2"/>
+    <text x="18" y="34" fill="#EDF1FA" font-family="Quicksand, sans-serif" font-size="15.5" font-weight="700">Pink Noise</text>
+    <text x="18" y="54" fill="#9AA5BE" font-family="Nunito, sans-serif" font-size="11.5">Balanced 1/f drop-off</text>
+    <circle cx="156" cy="38" r="21" fill="url(#d-knob)" stroke="#313B55" stroke-width="1" filter="url(#d-shadow-sm)"/>
+    <circle cx="156" cy="38" r="3" fill="#EDF1FA"/>
+    <path d="M149 33a9 9 0 0 0 0 10M163 33a9 9 0 0 1 0 10" fill="none" stroke="#EDF1FA" stroke-width="1.6" stroke-linecap="round"/>
+    <text x="18" y="132" fill="#9AA5BE" font-family="Nunito, sans-serif" font-size="11">Deep sleep steady</text>
+    <text x="176" y="132" text-anchor="end" fill="#9AA5BE" opacity="0.65" font-family="JetBrains Mono, monospace" font-size="11">Off</text>
+  </g>
+
+  <!-- Brown Noise (Off) -->
+  <g transform="translate(668, 170)">
+    <rect width="194" height="152" rx="26" fill="url(#d-box)" stroke="#2A3248" stroke-width="1" filter="url(#d-shadow)"/>
+    <line x1="20" y1="1.5" x2="174" y2="1.5" stroke="#ffffff" stroke-opacity="0.11" stroke-width="1.2"/>
+    <text x="18" y="34" fill="#EDF1FA" font-family="Quicksand, sans-serif" font-size="15.5" font-weight="700">Brown Noise</text>
+    <text x="18" y="54" fill="#9AA5BE" font-family="Nunito, sans-serif" font-size="11.5">Warm low bass rumble</text>
+    <circle cx="156" cy="38" r="21" fill="url(#d-knob)" stroke="#313B55" stroke-width="1" filter="url(#d-shadow-sm)"/>
+    <path d="M149 36h4l5-4v12l-5-4h-4z" fill="none" stroke="#EDF1FA" stroke-width="1.7" stroke-linejoin="round"/>
+    <text x="18" y="132" fill="#9AA5BE" font-family="Nunito, sans-serif" font-size="11">Quiets racing thoughts</text>
+    <text x="176" y="132" text-anchor="end" fill="#9AA5BE" opacity="0.65" font-family="JetBrains Mono, monospace" font-size="11">Off</text>
+  </g>
+
+  <!-- Row 2 -->
+  <!-- Gentle Rain (ACTIVE WITH BACKLIT GLOW + SLIDER) -->
+  <g transform="translate(248, 340)">
+    <rect width="194" height="152" rx="26" fill="url(#d-box-lit)" stroke="#FFBE66" stroke-width="1.2" filter="url(#d-shadow)"/>
+    <rect width="194" height="152" rx="26" fill="url(#d-glow-bloom)"/>
+    <text x="18" y="34" fill="#EDF1FA" font-family="Quicksand, sans-serif" font-size="15.5" font-weight="700">Gentle Rain</text>
+    <text x="18" y="54" fill="#9AA5BE" font-family="Nunito, sans-serif" font-size="11.5">Evening drizzle &amp; drops</text>
+    <circle cx="156" cy="38" r="22" fill="url(#d-knob-lit)" stroke="#FFF7DF" stroke-width="1" filter="url(#d-amber-halo)"/>
+    <path d="M149 39a4.5 4.5 0 0 1 .7-8.9 5.5 5.5 0 0 1 10.6 1.4 3.5 3.5 0 0 1 .2 7.5zM152 43l-1 3M156 43l-1 3M160 43l-1 3" fill="none" stroke="#592C03" stroke-width="1.7" stroke-linecap="round"/>
+    <line x1="18" y1="100" x2="176" y2="100" stroke="#2D364D" stroke-width="1"/>
+    <!-- 3D Recessed Slider -->
+    <rect x="18" y="119" width="122" height="10" rx="5" fill="#0E121B" stroke="#2A3248" stroke-width="1"/>
+    <rect x="19" y="120" width="80" height="8" rx="4" fill="#FFBE66"/>
+    <circle cx="99" cy="124" r="10.5" fill="url(#d-knob)" stroke="#3E4964" stroke-width="1.5" filter="url(#d-shadow-sm)"/>
+    <text x="176" y="128" text-anchor="end" fill="#EDF1FA" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600">65%</text>
+  </g>
+
+  <!-- Window Downpour (Off) -->
+  <g transform="translate(458, 340)">
+    <rect width="194" height="152" rx="26" fill="url(#d-box)" stroke="#2A3248" stroke-width="1" filter="url(#d-shadow)"/>
+    <line x1="20" y1="1.5" x2="174" y2="1.5" stroke="#ffffff" stroke-opacity="0.11" stroke-width="1.2"/>
+    <text x="18" y="34" fill="#EDF1FA" font-family="Quicksand, sans-serif" font-size="15.5" font-weight="700">Window Rain</text>
+    <text x="18" y="54" fill="#9AA5BE" font-family="Nunito, sans-serif" font-size="11.5">Stereo storm on glass</text>
+    <circle cx="156" cy="38" r="21" fill="url(#d-knob)" stroke="#313B55" stroke-width="1" filter="url(#d-shadow-sm)"/>
+    <path d="M156 30c3.5 4.8 5.2 7.5 5.2 10a5.2 5.2 0 1 1-10.4 0c0-2.5 1.7-5.2 5.2-10z" fill="none" stroke="#EDF1FA" stroke-width="1.7"/>
+    <text x="18" y="132" fill="#9AA5BE" font-family="Nunito, sans-serif" font-size="11">Cozy indoor shelter</text>
+    <text x="176" y="132" text-anchor="end" fill="#9AA5BE" opacity="0.65" font-family="JetBrains Mono, monospace" font-size="11">Off</text>
+  </g>
+
+  <!-- Distant Thunder (ACTIVE WITH BACKLIT GLOW + SLIDER) -->
+  <g transform="translate(668, 340)">
+    <rect width="194" height="152" rx="26" fill="url(#d-box-lit)" stroke="#FFBE66" stroke-width="1.2" filter="url(#d-shadow)"/>
+    <rect width="194" height="152" rx="26" fill="url(#d-glow-bloom)"/>
+    <text x="18" y="34" fill="#EDF1FA" font-family="Quicksand, sans-serif" font-size="15.5" font-weight="700">Thunder</text>
+    <text x="18" y="54" fill="#9AA5BE" font-family="Nunito, sans-serif" font-size="11.5">Low rolling rumbles</text>
+    <circle cx="156" cy="38" r="22" fill="url(#d-knob-lit)" stroke="#FFF7DF" stroke-width="1" filter="url(#d-amber-halo)"/>
+    <path d="M158 30l-6 8h5l-2 8 7-9h-5z" fill="none" stroke="#592C03" stroke-width="1.8" stroke-linejoin="round"/>
+    <line x1="18" y1="100" x2="176" y2="100" stroke="#2D364D" stroke-width="1"/>
+    <!-- 3D Recessed Slider -->
+    <rect x="18" y="119" width="122" height="10" rx="5" fill="#0E121B" stroke="#2A3248" stroke-width="1"/>
+    <rect x="19" y="120" width="56" height="8" rx="4" fill="#FFBE66"/>
+    <circle cx="75" cy="124" r="10.5" fill="url(#d-knob)" stroke="#3E4964" stroke-width="1.5" filter="url(#d-shadow-sm)"/>
+    <text x="176" y="128" text-anchor="end" fill="#EDF1FA" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600">45%</text>
+  </g>
+
+  <!-- Row 3 -->
+  <g transform="translate(248, 510)">
+    <rect width="194" height="152" rx="26" fill="url(#d-box)" stroke="#2A3248" stroke-width="1" filter="url(#d-shadow)"/>
+    <text x="18" y="34" fill="#EDF1FA" font-family="Quicksand, sans-serif" font-size="15.5" font-weight="700">Ocean Waves</text>
+    <text x="18" y="54" fill="#9AA5BE" font-family="Nunito, sans-serif" font-size="11.5">Slow surf on dark sand</text>
+    <circle cx="156" cy="38" r="21" fill="url(#d-knob)" stroke="#313B55" stroke-width="1" filter="url(#d-shadow-sm)"/>
+    <path d="M147 36q4-4 9 0t9 0M147 42q4-4 9 0t9 0" fill="none" stroke="#EDF1FA" stroke-width="1.7" stroke-linecap="round"/>
+    <text x="18" y="132" fill="#9AA5BE" font-family="Nunito, sans-serif" font-size="11">10s breathing tide</text>
+    <text x="176" y="132" text-anchor="end" fill="#9AA5BE" opacity="0.65" font-family="JetBrains Mono, monospace" font-size="11">Off</text>
+  </g>
+
+  <g transform="translate(458, 510)">
+    <rect width="194" height="152" rx="26" fill="url(#d-box)" stroke="#2A3248" stroke-width="1" filter="url(#d-shadow)"/>
+    <text x="18" y="34" fill="#EDF1FA" font-family="Quicksand, sans-serif" font-size="15.5" font-weight="700">Hearth Fire</text>
+    <text x="18" y="54" fill="#9AA5BE" font-family="Nunito, sans-serif" font-size="11.5">Warm glowing embers</text>
+    <circle cx="156" cy="38" r="21" fill="url(#d-knob)" stroke="#313B55" stroke-width="1" filter="url(#d-shadow-sm)"/>
+    <path d="M156 29c4 4 6 7 6 10a6 6 0 1 1-12 0c0-2 1.5-4 3-6 0 2 1.5 3 2.5 3 0-2.5.5-5 .5-7z" fill="none" stroke="#EDF1FA" stroke-width="1.7" stroke-linejoin="round"/>
+    <text x="18" y="132" fill="#9AA5BE" font-family="Nunito, sans-serif" font-size="11">Cabin stillness</text>
+    <text x="176" y="132" text-anchor="end" fill="#9AA5BE" opacity="0.65" font-family="JetBrains Mono, monospace" font-size="11">Off</text>
+  </g>
+
+  <g transform="translate(668, 510)">
+    <rect width="194" height="152" rx="26" fill="url(#d-box)" stroke="#2A3248" stroke-width="1" filter="url(#d-shadow)"/>
+    <text x="18" y="34" fill="#EDF1FA" font-family="Quicksand, sans-serif" font-size="15.5" font-weight="700">Singing Bowl</text>
+    <text x="18" y="54" fill="#9AA5BE" font-family="Nunito, sans-serif" font-size="11.5">Resonant bronze tones</text>
+    <circle cx="156" cy="38" r="21" fill="url(#d-knob)" stroke="#313B55" stroke-width="1" filter="url(#d-shadow-sm)"/>
+    <path d="M150 42h12m-10-2a4 4 0 0 1 8 0v2h-8z" fill="none" stroke="#EDF1FA" stroke-width="1.7" stroke-linecap="round"/>
+    <text x="18" y="132" fill="#9AA5BE" font-family="Nunito, sans-serif" font-size="11">174 Hz shimmer</text>
+    <text x="176" y="132" text-anchor="end" fill="#9AA5BE" opacity="0.65" font-family="JetBrains Mono, monospace" font-size="11">Off</text>
+  </g>
+
+  <!-- Right Detail Pane (Active Mix & Sleep Timer) -->
+  <rect x="896" y="0" width="384" height="720" rx="20" fill="#181D29"/>
+  <rect x="896" y="0" width="24" height="720" fill="#181D29"/>
+  <line x1="896" y1="0" x2="896" y2="720" stroke="#272F43" stroke-width="1"/>
+
+  <!-- Panel Header -->
+  <g transform="translate(924, 30)">
+    <text x="0" y="22" fill="#EDF1FA" font-family="Quicksand, sans-serif" font-size="19" font-weight="700">Active Mix</text>
+    <text x="0" y="42" fill="#9AA5BE" font-family="Nunito, sans-serif" font-size="12">2 layers · Playing offline</text>
+    <rect x="218" y="4" width="110" height="38" rx="19" fill="url(#d-box)" stroke="#2A3248" stroke-width="1" filter="url(#d-shadow-sm)"/>
+    <text x="273" y="27" text-anchor="middle" fill="#EDF1FA" font-family="Nunito, sans-serif" font-size="12" font-weight="600">Nightstand</text>
+  </g>
+
+  <!-- 3D Transport Deck -->
+  <g transform="translate(924, 92)">
+    <rect width="328" height="214" rx="28" fill="url(#d-box)" stroke="#2A3248" stroke-width="1" filter="url(#d-shadow)"/>
+    <!-- Recessed Visualizer Trough -->
+    <rect x="18" y="18" width="292" height="58" rx="16" fill="#0E121B" stroke="#252D40" stroke-width="1"/>
+    <!-- Luminous Acoustic Waveform Bars -->
+    <g fill="url(#d-bar-glow)">
+      <rect x="34" y="41" width="7" height="12" rx="3.5" opacity="0.65"/>
+      <rect x="49" y="33" width="7" height="28" rx="3.5" opacity="0.82"/>
+      <rect x="64" y="27" width="7" height="40" rx="3.5"/>
+      <rect x="79" y="31" width="7" height="32" rx="3.5" opacity="0.9"/>
+      <rect x="94" y="37" width="7" height="20" rx="3.5" opacity="0.78"/>
+      <rect x="109" y="25" width="7" height="44" rx="3.5"/>
+      <rect x="124" y="29" width="7" height="36" rx="3.5" opacity="0.92"/>
+      <rect x="139" y="35" width="7" height="24" rx="3.5" opacity="0.8"/>
+      <rect x="154" y="24" width="7" height="46" rx="3.5"/>
+      <rect x="169" y="28" width="7" height="38" rx="3.5"/>
+      <rect x="184" y="34" width="7" height="26" rx="3.5" opacity="0.85"/>
+      <rect x="199" y="26" width="7" height="42" rx="3.5"/>
+      <rect x="214" y="32" width="7" height="30" rx="3.5" opacity="0.9"/>
+      <rect x="229" y="38" width="7" height="18" rx="3.5" opacity="0.76"/>
+      <rect x="244" y="30" width="7" height="34" rx="3.5" opacity="0.88"/>
+      <rect x="259" y="36" width="7" height="22" rx="3.5" opacity="0.78"/>
+      <rect x="274" y="40" width="7" height="14" rx="3.5" opacity="0.65"/>
+      <rect x="289" y="42" width="7" height="10" rx="3.5" opacity="0.55"/>
+    </g>
+
+    <!-- 3D Primary Pause Button + Clear Orb -->
+    <rect x="18" y="92" width="232" height="48" rx="24" fill="url(#d-btn-pri)" filter="url(#d-pri-shadow)"/>
+    <text x="134" y="121" text-anchor="middle" fill="#10245E" font-family="Quicksand, sans-serif" font-size="14.5" font-weight="700">Pause</text>
+    <circle cx="286" cy="116" r="24" fill="url(#d-knob)" stroke="#2F3850" stroke-width="1" filter="url(#d-shadow-sm)"/>
+    <path d="M281 116a6 6 0 1 1 2 4.5" fill="none" stroke="#9AA5BE" stroke-width="1.8" stroke-linecap="round"/>
+
+    <!-- 3D Master Volume Groove -->
+    <circle cx="34" cy="176" r="16" fill="url(#d-knob)" stroke="#2F3850" stroke-width="1"/>
+    <rect x="64" y="171" width="204" height="10" rx="5" fill="#0E121B" stroke="#2A3248" stroke-width="1"/>
+    <rect x="65" y="172" width="160" height="8" rx="4" fill="#FFBE66"/>
+    <circle cx="225" cy="176" r="11" fill="url(#d-knob)" stroke="#404B68" stroke-width="1.5" filter="url(#d-shadow-sm)"/>
+    <text x="310" y="180" text-anchor="end" fill="#9AA5BE" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="600">80%</text>
+  </g>
+
+  <!-- Sleep Timer Section -->
+  <g transform="translate(924, 334)">
+    <text x="0" y="16" fill="#EDF1FA" font-family="Quicksand, sans-serif" font-size="14.5" font-weight="700">Sleep Timer</text>
+    <text x="328" y="16" text-anchor="end" fill="#9AA5BE" font-family="JetBrains Mono, monospace" font-size="11.5">Stops in 44:18</text>
+
+    <!-- Active Countdown Card -->
+    <g transform="translate(0, 28)">
+      <rect width="328" height="86" rx="22" fill="url(#d-box-lit)" stroke="#FFBE66" stroke-width="1" filter="url(#d-shadow-sm)"/>
+      <rect width="328" height="86" rx="22" fill="url(#d-glow-bloom)"/>
+      <text x="18" y="34" fill="#EDF1FA" font-family="JetBrains Mono, monospace" font-size="24" font-weight="600">44:18</text>
+      <text x="18" y="52" fill="#9AA5BE" font-family="Nunito, sans-serif" font-size="11">Gentle 30s volume fade-out</text>
+      <rect x="200" y="16" width="52" height="32" rx="16" fill="url(#d-box)" stroke="#2F3850" stroke-width="1"/>
+      <text x="226" y="36" text-anchor="middle" fill="#EDF1FA" font-family="Nunito, sans-serif" font-size="11.5" font-weight="600">+ 5m</text>
+      <rect x="260" y="16" width="54" height="32" rx="16" fill="url(#d-box)" stroke="#2F3850" stroke-width="1"/>
+      <text x="287" y="36" text-anchor="middle" fill="#9AA5BE" font-family="Nunito, sans-serif" font-size="11.5" font-weight="600">Cancel</text>
+      <rect x="18" y="64" width="292" height="8" rx="4" fill="#0E121B"/>
+      <rect x="19" y="65" width="266" height="6" rx="3" fill="#FFBE66"/>
+    </g>
+
+    <!-- 3D Timer Keycaps -->
+    <g transform="translate(0, 128)" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="600">
+      <rect x="0" y="0" width="76" height="38" rx="19" fill="url(#d-box)" stroke="#2A3248" stroke-width="1" filter="url(#d-shadow-sm)"/>
+      <text x="38" y="23" text-anchor="middle" fill="#EDF1FA">Off</text>
+      <rect x="84" y="0" width="76" height="38" rx="19" fill="url(#d-box)" stroke="#2A3248" stroke-width="1" filter="url(#d-shadow-sm)"/>
+      <text x="122" y="23" text-anchor="middle" fill="#EDF1FA">15m</text>
+      <rect x="168" y="0" width="76" height="38" rx="19" fill="url(#d-box)" stroke="#2A3248" stroke-width="1" filter="url(#d-shadow-sm)"/>
+      <text x="206" y="23" text-anchor="middle" fill="#EDF1FA">30m</text>
+      <rect x="252" y="0" width="76" height="38" rx="19" fill="url(#d-box-lit)" stroke="#FFBE66" stroke-width="1" filter="url(#d-shadow-sm)"/>
+      <text x="290" y="23" text-anchor="middle" fill="#EDF1FA">45m</text>
+
+      <rect x="0" y="48" width="76" height="38" rx="19" fill="url(#d-box)" stroke="#2A3248" stroke-width="1" filter="url(#d-shadow-sm)"/>
+      <text x="38" y="71" text-anchor="middle" fill="#EDF1FA">60m</text>
+      <rect x="84" y="48" width="76" height="38" rx="19" fill="url(#d-box)" stroke="#2A3248" stroke-width="1" filter="url(#d-shadow-sm)"/>
+      <text x="122" y="71" text-anchor="middle" fill="#EDF1FA">90m</text>
+      <rect x="168" y="48" width="76" height="38" rx="19" fill="url(#d-box)" stroke="#2A3248" stroke-width="1" filter="url(#d-shadow-sm)"/>
+      <text x="206" y="71" text-anchor="middle" fill="#EDF1FA">2h</text>
+      <rect x="252" y="48" width="76" height="38" rx="19" fill="url(#d-box)" stroke="#2A3248" stroke-width="1" filter="url(#d-shadow-sm)"/>
+      <text x="290" y="71" text-anchor="middle" fill="#A6BCFF">Custom</text>
+    </g>
+  </g>
+
+  <!-- Active Sound Layers Footer Preview -->
+  <g transform="translate(924, 578)">
+    <text x="0" y="14" fill="#EDF1FA" font-family="Quicksand, sans-serif" font-size="14" font-weight="700">Sound Layers</text>
+    <rect x="0" y="26" width="328" height="44" rx="20" fill="url(#d-box)" stroke="#2A3248" stroke-width="1" filter="url(#d-shadow-sm)"/>
+    <circle cx="24" cy="48" r="12" fill="url(#d-knob-lit)"/>
+    <text x="46" y="53" fill="#EDF1FA" font-family="Quicksand, sans-serif" font-size="13" font-weight="700">Gentle Rain</text>
+    <text x="310" y="53" text-anchor="end" fill="#9AA5BE" font-family="JetBrains Mono, monospace" font-size="11.5">65%</text>
+
+    <rect x="0" y="78" width="328" height="44" rx="20" fill="url(#d-box)" stroke="#2A3248" stroke-width="1" filter="url(#d-shadow-sm)"/>
+    <circle cx="24" cy="100" r="12" fill="url(#d-knob-lit)"/>
+    <text x="46" y="105" fill="#EDF1FA" font-family="Quicksand, sans-serif" font-size="13" font-weight="700">Distant Thunder</text>
+    <text x="310" y="105" text-anchor="end" fill="#9AA5BE" font-family="JetBrains Mono, monospace" font-size="11.5">45%</text>
+  </g>
+</svg>
