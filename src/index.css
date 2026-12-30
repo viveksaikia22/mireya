@@ -1,0 +1,627 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ============================================================================
+   Material 3 × Tactile 3D Ceramic Design System (Light & Dark × 4 Color Seeds)
+   ============================================================================ */
+:root {
+  --font-display: 'Quicksand', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: 'Nunito', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Light Mode Matte Ceramic Canvas & Surfaces (Indigo Seed Default) */
+  --md-bg: #EAEEF3;
+  --md-surface: #F7F9FC;
+  --md-surface-low: #E4E9F0;
+  --md-surface-high: #DCE2EC;
+  --md-surface-highest: #CFD7E4;
+  --md-outline: #C3CCD9;
+  --md-outline-variant: #D7DFEA;
+  --md-on-surface: #1A202E;
+  --md-on-surface-muted: #5C6578;
+
+  --md-primary: #4660B8;
+  --md-on-primary: #FFFFFF;
+  --md-primary-container: #E5ECFF;
+  --md-on-primary-container: #192B6B;
+  --md-secondary-container: #E5EAF4;
+  --md-on-secondary-container: #242E47;
+  --md-accent-soft: rgba(70, 96, 184, 0.14);
+
+  /* 3D Ceramic Lighting & Extrusion Tokens (Light Mode) */
+  --t3d-top: #FFFFFF;
+  --t3d-mid: #F5F7FA;
+  --t3d-bot: #E6EBF2;
+  --t3d-rim: #D1D8E3;
+  --t3d-highlight: rgba(255, 255, 255, 0.96);
+  --t3d-shadow-far: rgba(28, 38, 56, 0.15);
+  --t3d-shadow-near: rgba(28, 38, 56, 0.08);
+  --t3d-well-bg: #DFE5EE;
+  --t3d-well-shadow-dark: rgba(28, 38, 56, 0.16);
+  --t3d-well-shadow-light: rgba(255, 255, 255, 0.88);
+
+  /* Signature Warm Backlit Switch Glow (inspired by sculptural ceramic switches) */
+  --t3d-glow-core: #FFF5D6;
+  --t3d-glow-mid: #FFCC7A;
+  --t3d-glow-outer: rgba(245, 166, 66, 0.42);
+  --t3d-glow-ambient: rgba(245, 166, 66, 0.22);
+  --t3d-glow-icon: #8C4A08;
+
+  /* 3D Primary Button Extrusion */
+  --t3d-pri-top: #5A75D0;
+  --t3d-pri-bot: #3A52A4;
+  --t3d-pri-rim: #293D82;
+  --t3d-pri-glow: rgba(70, 96, 184, 0.34);
+}
+
+:root[data-seed="sage"] {
+  --md-bg: #E9EFEA;
+  --md-surface: #F6FAF7;
+  --md-surface-low: #E1EAE3;
+  --md-surface-high: #D6E3D9;
+  --md-surface-highest: #C8D9CC;
+  --md-outline: #BACBC0;
+  --md-outline-variant: #D2E0D6;
+  --md-on-surface: #17231D;
+  --md-on-surface-muted: #52645A;
+
+  --md-primary: #2F7056;
+  --md-on-primary: #FFFFFF;
+  --md-primary-container: #D4EEDF;
+  --md-on-primary-container: #0E3B29;
+  --md-secondary-container: #E0EBE4;
+  --md-on-secondary-container: #1E382D;
+  --md-accent-soft: rgba(47, 112, 86, 0.14);
+
+  --t3d-top: #FFFFFF;
+  --t3d-mid: #F4F8F5;
+  --t3d-bot: #E4ECE6;
+  --t3d-rim: #C9D8CE;
+  --t3d-well-bg: #DCE6DF;
+
+  --t3d-glow-core: #E8FFF3;
+  --t3d-glow-mid: #7CE0B2;
+  --t3d-glow-outer: rgba(54, 178, 125, 0.38);
+  --t3d-glow-ambient: rgba(54, 178, 125, 0.18);
+  --t3d-glow-icon: #0D4B33;
+
+  --t3d-pri-top: #3E8669;
+  --t3d-pri-bot: #276049;
+  --t3d-pri-rim: #1A4634;
+  --t3d-pri-glow: rgba(47, 112, 86, 0.32);
+}
+
+:root[data-seed="amber"] {
+  --md-bg: #F1EDE7;
+  --md-surface: #FAF8F5;
+  --md-surface-low: #EAE3D9;
+  --md-surface-high: #E0D7CA;
+  --md-surface-highest: #D5C9B9;
+  --md-outline: #C8BAA8;
+  --md-outline-variant: #DFD5C8;
+  --md-on-surface: #241D15;
+  --md-on-surface-muted: #6C5F50;
+
+  --md-primary: #9C6126;
+  --md-on-primary: #FFFFFF;
+  --md-primary-container: #F8E2C9;
+  --md-on-primary-container: #472708;
+  --md-secondary-container: #EFE6DA;
+  --md-on-secondary-container: #3F3122;
+  --md-accent-soft: rgba(156, 97, 38, 0.14);
+
+  --t3d-top: #FFFFFF;
+  --t3d-mid: #FAF7F3;
+  --t3d-bot: #ECE5DC;
+  --t3d-rim: #D4C8B9;
+  --t3d-well-bg: #E5DDD2;
+
+  --t3d-glow-core: #FFF4D4;
+  --t3d-glow-mid: #FFBE64;
+  --t3d-glow-outer: rgba(235, 146, 44, 0.46);
+  --t3d-glow-ambient: rgba(235, 146, 44, 0.24);
+  --t3d-glow-icon: #6D3704;
+
+  --t3d-pri-top: #B47434;
+  --t3d-pri-bot: #8B531D;
+  --t3d-pri-rim: #663A11;
+  --t3d-pri-glow: rgba(156, 97, 38, 0.34);
+}
+
+:root[data-seed="rose"] {
+  --md-bg: #F0EBF1;
+  --md-surface: #FAF7FB;
+  --md-surface-low: #E9E0EB;
+  --md-surface-high: #DFD4E2;
+  --md-surface-highest: #D3C5D7;
+  --md-outline: #C6B5CB;
+  --md-outline-variant: #DDD1E1;
+  --md-on-surface: #221826;
+  --md-on-surface-muted: #68586E;
+
+  --md-primary: #824E85;
+  --md-on-primary: #FFFFFF;
+  --md-primary-container: #F4DDF6;
+  --md-on-primary-container: #3D1740;
+  --md-secondary-container: #EDE2F0;
+  --md-on-secondary-container: #3D2A40;
+  --md-accent-soft: rgba(130, 78, 133, 0.14);
+
+  --t3d-top: #FFFFFF;
+  --t3d-mid: #FAF6FB;
+  --t3d-bot: #ECE3EE;
+  --t3d-rim: #D4C5D8;
+  --t3d-well-bg: #E5DBE8;
+
+  --t3d-glow-core: #FFF0FA;
+  --t3d-glow-mid: #F0A6DB;
+  --t3d-glow-outer: rgba(206, 114, 186, 0.4);
+  --t3d-glow-ambient: rgba(206, 114, 186, 0.2);
+  --t3d-glow-icon: #5C1B57;
+
+  --t3d-pri-top: #98629B;
+  --t3d-pri-bot: #734276;
+  --t3d-pri-rim: #522C55;
+  --t3d-pri-glow: rgba(130, 78, 133, 0.32);
+}
+
+/* ============================================================================
+   Dark Mode Sculpted Matte Obsidian Ceramic Tokens
+   ============================================================================ */
+.dark {
+  --md-bg: #11151E;
+  --md-surface: #181D29;
+  --md-surface-low: #141923;
+  --md-surface-high: #232A3B;
+  --md-surface-highest: #2C3449;
+  --md-outline: #3C4660;
+  --md-outline-variant: #272F43;
+  --md-on-surface: #EDF1FA;
+  --md-on-surface-muted: #9AA5BE;
+
+  --md-primary: #A6BCFF;
+  --md-on-primary: #10245E;
+  --md-primary-container: #263B78;
+  --md-on-primary-container: #E2E9FF;
+  --md-secondary-container: #232A3B;
+  --md-on-secondary-container: #DAE1F4;
+  --md-accent-soft: rgba(166, 188, 255, 0.14);
+
+  --t3d-top: #283044;
+  --t3d-mid: #1F2536;
+  --t3d-bot: #171C29;
+  --t3d-rim: #0B0E16;
+  --t3d-highlight: rgba(255, 255, 255, 0.11);
+  --t3d-shadow-far: rgba(0, 0, 0, 0.56);
+  --t3d-shadow-near: rgba(0, 0, 0, 0.38);
+  --t3d-well-bg: #0E121B;
+  --t3d-well-shadow-dark: rgba(0, 0, 0, 0.65);
+  --t3d-well-shadow-light: rgba(255, 255, 255, 0.06);
+
+  /* Warm Nocturnal Amber-Cream Backlit Glow in Dark Mode */
+  --t3d-glow-core: #FFF4D2;
+  --t3d-glow-mid: #FFBE66;
+  --t3d-glow-outer: rgba(255, 178, 76, 0.55);
+  --t3d-glow-ambient: rgba(255, 178, 76, 0.24);
+  --t3d-glow-icon: #592C03;
+
+  --t3d-pri-top: #B8CAFF;
+  --t3d-pri-bot: #8CA8FA;
+  --t3d-pri-rim: #5B78D6;
+  --t3d-pri-glow: rgba(166, 188, 255, 0.34);
+}
+
+.dark[data-seed="sage"] {
+  --md-bg: #0F1512;
+  --md-surface: #151E19;
+  --md-surface-low: #121A16;
+  --md-surface-high: #1F2C25;
+  --md-surface-highest: #293930;
+  --md-outline: #394E43;
+  --md-outline-variant: #23322A;
+  --md-on-surface: #E9F4EE;
+  --md-on-surface-muted: #95ACA0;
+
+  --md-primary: #8FD4B5;
+  --md-on-primary: #063523;
+  --md-primary-container: #1B4E3A;
+  --md-on-primary-container: #D1EFE0;
+  --md-secondary-container: #1E2C25;
+  --md-on-secondary-container: #D5E6DD;
+
+  --t3d-top: #23322A;
+  --t3d-mid: #1B2721;
+  --t3d-bot: #131C17;
+  --t3d-rim: #080D0A;
+  --t3d-well-bg: #0C120F;
+
+  --t3d-glow-core: #E5FFF3;
+  --t3d-glow-mid: #7CE0B2;
+  --t3d-glow-outer: rgba(108, 224, 170, 0.5);
+  --t3d-glow-ambient: rgba(108, 224, 170, 0.22);
+  --t3d-glow-icon: #073824;
+
+  --t3d-pri-top: #A4DFC4;
+  --t3d-pri-bot: #76C3A0;
+  --t3d-pri-rim: #4B9574;
+  --t3d-pri-glow: rgba(143, 212, 181, 0.34);
+}
+
+.dark[data-seed="amber"] {
+  --md-bg: #14100D;
+  --md-surface: #1D1712;
+  --md-surface-low: #18130F;
+  --md-surface-high: #2B221B;
+  --md-surface-highest: #372C23;
+  --md-outline: #4F4033;
+  --md-outline-variant: #31271E;
+  --md-on-surface: #F6EFE6;
+  --md-on-surface-muted: #B6A694;
+
+  --md-primary: #EBB884;
+  --md-on-primary: #3D2105;
+  --md-primary-container: #633B14;
+  --md-on-primary-container: #FCE6CE;
+  --md-secondary-container: #2B221B;
+  --md-on-secondary-container: #EADCCF;
+
+  --t3d-top: #31271F;
+  --t3d-mid: #261E18;
+  --t3d-bot: #1B1510;
+  --t3d-rim: #0D0906;
+  --t3d-well-bg: #100C09;
+
+  --t3d-glow-core: #FFF3D1;
+  --t3d-glow-mid: #FFB95C;
+  --t3d-glow-outer: rgba(255, 172, 68, 0.56);
+  --t3d-glow-ambient: rgba(255, 172, 68, 0.25);
+  --t3d-glow-icon: #572802;
+
+  --t3d-pri-top: #F2C79A;
+  --t3d-pri-bot: #D9A26B;
+  --t3d-pri-rim: #A46F3B;
+  --t3d-pri-glow: rgba(235, 184, 132, 0.34);
+}
+
+.dark[data-seed="rose"] {
+  --md-bg: #141016;
+  --md-surface: #1D1721;
+  --md-surface-low: #18131B;
+  --md-surface-high: #2B2331;
+  --md-surface-highest: #372D3E;
+  --md-outline: #4E4058;
+  --md-outline-variant: #302737;
+  --md-on-surface: #F4EDF7;
+  --md-on-surface-muted: #B2A1BA;
+
+  --md-primary: #E1B5E4;
+  --md-on-primary: #3B173E;
+  --md-primary-container: #58315B;
+  --md-on-primary-container: #F8E3FA;
+  --md-secondary-container: #2B2331;
+  --md-on-secondary-container: #E7DBEC;
+
+  --t3d-top: #312737;
+  --t3d-mid: #261E2B;
+  --t3d-bot: #1B151F;
+  --t3d-rim: #0D0910;
+  --t3d-well-bg: #100C13;
+
+  --t3d-glow-core: #FFF0FA;
+  --t3d-glow-mid: #F0A6DB;
+  --t3d-glow-outer: rgba(226, 134, 206, 0.5);
+  --t3d-glow-ambient: rgba(226, 134, 206, 0.22);
+  --t3d-glow-icon: #4A1346;
+
+  --t3d-pri-top: #ECC7EE;
+  --t3d-pri-bot: #CE9ED2;
+  --t3d-pri-rim: #9C6AA0;
+  --t3d-pri-glow: rgba(225, 181, 228, 0.34);
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--md-bg);
+    color: var(--md-on-surface);
+    font-family: var(--font-sans);
+    transition: background-color 180ms cubic-bezier(0.16, 1, 0.3, 1), color 180ms cubic-bezier(0.16, 1, 0.3, 1);
+    overscroll-behavior-y: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .dark body {
+    letter-spacing: 0.008em;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono-tabular {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* ============================================================================
+   Sculptural 3D Ceramic Box, Pill, Button, Knob & Well Primitives
+   ============================================================================ */
+
+/* Raised 3D Ceramic Box (Sound Switches, Cards, Interactive Tiles) */
+.tactile-box {
+  background: linear-gradient(180deg, var(--t3d-top) 0%, var(--t3d-mid) 58%, var(--t3d-bot) 100%);
+  border: 1px solid var(--t3d-rim);
+  box-shadow:
+    inset 0 1.5px 1px var(--t3d-highlight),
+    inset 0 -2px 3px rgba(0, 0, 0, 0.05),
+    0 3px 0 0 var(--t3d-rim),
+    0 12px 22px -6px var(--t3d-shadow-far),
+    0 4px 8px -2px var(--t3d-shadow-near);
+  transition: transform 140ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 180ms cubic-bezier(0.16, 1, 0.3, 1), border-color 180ms ease;
+}
+
+.tactile-box-interactive:hover {
+  transform: translateY(-1px);
+  box-shadow:
+    inset 0 1.5px 1px var(--t3d-highlight),
+    inset 0 -2px 3px rgba(0, 0, 0, 0.05),
+    0 4px 0 0 var(--t3d-rim),
+    0 15px 26px -6px var(--t3d-shadow-far),
+    0 5px 10px -2px var(--t3d-shadow-near);
+}
+
+.tactile-box-interactive:active {
+  transform: translateY(2px);
+  box-shadow:
+    inset 0 1px 2px var(--t3d-highlight),
+    0 1px 0 0 var(--t3d-rim),
+    0 4px 10px -3px var(--t3d-shadow-far);
+}
+
+/* Illuminated Active 3D Ceramic Switch Box (soft glowing corner bloom) */
+.tactile-box-active {
+  background:
+    radial-gradient(circle at 86% 28%, var(--t3d-glow-ambient) 0%, transparent 62%),
+    linear-gradient(180deg, var(--t3d-top) 0%, var(--t3d-mid) 56%, var(--t3d-bot) 100%);
+  border: 1px solid var(--t3d-glow-mid);
+  box-shadow:
+    inset 0 1.5px 1px var(--t3d-highlight),
+    inset 0 0 18px var(--t3d-glow-ambient),
+    0 3px 0 0 var(--t3d-rim),
+    0 12px 24px -5px var(--t3d-glow-ambient),
+    0 10px 20px -6px var(--t3d-shadow-far);
+  transition: transform 140ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 180ms cubic-bezier(0.16, 1, 0.3, 1), border-color 180ms ease;
+}
+
+/* Sculpted 3D Raised Physical Knob (Icon Dial on Sound Switches) */
+.tactile-knob {
+  background: linear-gradient(160deg, var(--t3d-top) 0%, var(--t3d-bot) 100%);
+  border: 1px solid var(--t3d-rim);
+  box-shadow:
+    inset 0 1.5px 1px var(--t3d-highlight),
+    0 2px 0 0 var(--t3d-rim),
+    0 6px 12px -2px var(--t3d-shadow-far);
+  transition: transform 160ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 180ms ease, background 180ms ease;
+}
+
+/* Lit 3D Ceramic Knob (Backlit Warm/Accent Glow like Reference Bottom Switches) */
+.tactile-knob-lit {
+  background: radial-gradient(circle at 38% 32%, var(--t3d-glow-core) 0%, var(--t3d-glow-mid) 100%);
+  color: var(--t3d-glow-icon);
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  box-shadow:
+    inset 0 1.5px 2px rgba(255, 255, 255, 0.92),
+    0 0 18px 3px var(--t3d-glow-outer),
+    0 4px 12px -1px var(--t3d-glow-outer),
+    0 2px 0 0 rgba(0, 0, 0, 0.14);
+}
+
+/* Sculpted 3D Category Tabs & Small Hardware Keycaps (Timer buttons, Nav buttons) */
+.tactile-key {
+  background: linear-gradient(180deg, var(--t3d-top) 0%, var(--t3d-mid) 60%, var(--t3d-bot) 100%);
+  color: var(--md-on-surface);
+  border: 1px solid var(--t3d-rim);
+  box-shadow:
+    inset 0 1.5px 1px var(--t3d-highlight),
+    0 2.5px 0 0 var(--t3d-rim),
+    0 7px 14px -4px var(--t3d-shadow-far),
+    0 2px 5px -1px var(--t3d-shadow-near);
+  transition: transform 120ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 140ms ease, background 160ms ease;
+}
+
+.tactile-key:hover {
+  transform: translateY(-1px);
+  box-shadow:
+    inset 0 1.5px 1px var(--t3d-highlight),
+    0 3.5px 0 0 var(--t3d-rim),
+    0 9px 16px -4px var(--t3d-shadow-far);
+}
+
+.tactile-key:active {
+  transform: translateY(2px);
+  box-shadow:
+    inset 0 1px 2px var(--t3d-highlight),
+    0 0.5px 0 0 var(--t3d-rim),
+    0 2px 6px -2px var(--t3d-shadow-far);
+}
+
+.tactile-key-active {
+  background:
+    radial-gradient(circle at 82% 50%, var(--t3d-glow-ambient) 0%, transparent 65%),
+    linear-gradient(180deg, var(--t3d-top) 0%, var(--t3d-mid) 58%, var(--t3d-bot) 100%);
+  color: var(--md-on-surface);
+  border: 1px solid var(--t3d-glow-mid);
+  box-shadow:
+    inset 0 1.5px 1px var(--t3d-highlight),
+    inset 0 0 12px var(--t3d-glow-ambient),
+    0 2.5px 0 0 var(--t3d-rim),
+    0 6px 16px -3px var(--t3d-glow-ambient),
+    0 6px 12px -4px var(--t3d-shadow-far);
+  transition: transform 120ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 140ms ease;
+}
+
+.tactile-key-active:active {
+  transform: translateY(2px);
+}
+
+/* Sculpted 3D Primary Action Button (Play/Pause, Save, Install) */
+.tactile-btn-primary {
+  background: linear-gradient(180deg, var(--t3d-pri-top) 0%, var(--t3d-pri-bot) 100%);
+  color: var(--md-on-primary);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  box-shadow:
+    inset 0 1.5px 1px rgba(255, 255, 255, 0.38),
+    inset 0 -2px 3px rgba(0, 0, 0, 0.14),
+    0 3px 0 0 var(--t3d-pri-rim),
+    0 12px 22px -5px var(--t3d-pri-glow),
+    0 5px 10px -2px var(--t3d-shadow-far);
+  transition: transform 120ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 140ms ease, filter 140ms ease;
+}
+
+.tactile-btn-primary:hover:not(:disabled) {
+  filter: brightness(1.04);
+  transform: translateY(-1px);
+  box-shadow:
+    inset 0 1.5px 1px rgba(255, 255, 255, 0.42),
+    0 4px 0 0 var(--t3d-pri-rim),
+    0 14px 26px -5px var(--t3d-pri-glow),
+    0 6px 12px -2px var(--t3d-shadow-far);
+}
+
+.tactile-btn-primary:active:not(:disabled) {
+  transform: translateY(2.5px);
+  box-shadow:
+    inset 0 1px 2px rgba(0, 0, 0, 0.18),
+    0 0.5px 0 0 var(--t3d-pri-rim),
+    0 4px 10px -3px var(--t3d-pri-glow);
+}
+
+/* Recessed Carved 3D Ceramic Well (Visualizer Trough, Segmented Tray, Inputs) */
+.tactile-well {
+  background-color: var(--t3d-well-bg);
+  border: 1px solid var(--t3d-rim);
+  box-shadow:
+    inset 0 3px 6px var(--t3d-well-shadow-dark),
+    inset 0 -1.5px 2px var(--t3d-well-shadow-light);
+}
+
+/* ============================================================================
+   3D Carved Groove Slider with Sculpted Ceramic Spherical Knob
+   ============================================================================ */
+input[type="range"].m3-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 30px;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type="range"].m3-slider:focus-visible {
+  outline: 2px solid var(--md-primary);
+  outline-offset: 2px;
+  border-radius: 999px;
+}
+
+input[type="range"].m3-slider::-webkit-slider-runnable-track {
+  height: 10px;
+  border-radius: 999px;
+  background: linear-gradient(
+    90deg,
+    var(--t3d-glow-mid) 0%,
+    var(--t3d-glow-mid) var(--slider-pct, 50%),
+    var(--t3d-well-bg) var(--slider-pct, 50%),
+    var(--t3d-well-bg) 100%
+  );
+  border: 1px solid var(--t3d-rim);
+  box-shadow:
+    inset 0 2px 4px var(--t3d-well-shadow-dark),
+    0 1px 0 var(--t3d-highlight);
+}
+
+input[type="range"].m3-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 999px;
+  background: radial-gradient(circle at 35% 30%, var(--t3d-top) 0%, var(--t3d-bot) 100%);
+  border: 1.5px solid var(--t3d-rim);
+  margin-top: -8px;
+  box-shadow:
+    inset 0 2px 2px var(--t3d-highlight),
+    0 2px 0 0 var(--t3d-rim),
+    0 5px 10px rgba(0, 0, 0, 0.25);
+  transition: transform 140ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 140ms ease;
+}
+
+input[type="range"].m3-slider:active::-webkit-slider-thumb {
+  transform: scale(1.14);
+  background: radial-gradient(circle at 38% 32%, var(--t3d-glow-core) 0%, var(--t3d-glow-mid) 100%);
+  box-shadow:
+    inset 0 1.5px 2px rgba(255, 255, 255, 0.9),
+    0 0 14px 2px var(--t3d-glow-outer),
+    0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+input[type="range"].m3-slider::-moz-range-track {
+  height: 10px;
+  border-radius: 999px;
+  background: linear-gradient(
+    90deg,
+    var(--t3d-glow-mid) 0%,
+    var(--t3d-glow-mid) var(--slider-pct, 50%),
+    var(--t3d-well-bg) var(--slider-pct, 50%),
+    var(--t3d-well-bg) 100%
+  );
+  border: 1px solid var(--t3d-rim);
+  box-shadow:
+    inset 0 2px 4px var(--t3d-well-shadow-dark),
+    0 1px 0 var(--t3d-highlight);
+}
+
+input[type="range"].m3-slider::-moz-range-thumb {
+  width: 24px;
+  height: 24px;
+  border-radius: 999px;
+  background: radial-gradient(circle at 35% 30%, var(--t3d-top) 0%, var(--t3d-bot) 100%);
+  border: 1.5px solid var(--t3d-rim);
+  box-shadow:
+    inset 0 2px 2px var(--t3d-highlight),
+    0 2px 0 0 var(--t3d-rim),
+    0 5px 10px rgba(0, 0, 0, 0.25);
+}
+
+/* Foldable Hardware Hinge-Aware Layout Utilities (Galaxy Z Fold / Pixel Fold) */
+@media (horizontal-viewport-segments: 2) {
+  .fold-dual-pane {
+    display: grid;
+    grid-template-columns: env(viewport-segment-width 0 0) env(viewport-segment-width 1 0);
+    column-gap: calc(env(viewport-segment-left 1 0) - env(viewport-segment-right 0 0));
+  }
+}
+
+@media (vertical-viewport-segments: 2) {
+  .fold-tabletop-split {
+    display: grid;
+    grid-template-rows: env(viewport-segment-height 0 0) calc(env(viewport-segment-top 0 1) - env(viewport-segment-bottom 0 0)) env(viewport-segment-height 0 1);
+    height: 100dvh;
+  }
+}
+
+/* Safe area padding for Android gesture navigation & notches */
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+.pt-safe {
+  padding-top: max(0.5rem, env(safe-area-inset-top));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

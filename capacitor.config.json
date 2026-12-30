@@ -1,0 +1,17 @@
+{
+  "appId": "app.mireya.sleepsounds",
+  "appName": "Mireya",
+  "webDir": "dist",
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#10131C",
+    "webContentsDebuggingEnabled": false
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchAutoHide": true,
+      "backgroundColor": "#10131C",
+      "androidSplashResourceName": "splash"
+    }
+  }
+}
